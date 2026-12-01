@@ -7,6 +7,14 @@ import { ChevronRight, ArrowUpRight } from "lucide-react";
 const posts = [
   {
     title:
+      "Welche Hydraulikzylinder-Lösungen werden für Industriemaschinen in Deutschland benötigt?",
+    excerpt:
+      "Source high-quality hydraulic cylinders for industrial machinery from HPP. Explore customized designs, reliable solutions and export support. Contact us today!",
+    href: "/blog/hydraulic-cylinder-solutions-germany",
+    image: "/Hydraulic Cylinder/main.webp",
+  },
+  {
+    title:
       "How German OEMs Source Custom Hydraulic Cylinders, Oil Coolers and Screw Jacks: 2027 Buyer's Guide",
     excerpt:
       "Sourcing custom hydraulic cylinders, air & water cooled oil coolers and screw jacks for Germany? 2027 buyer guide + free RFQ checklist for OEMs.",

@@ -12,12 +12,17 @@ const corePages = [
   {
     path: "/blog/affordable-industrial-hydraulic-jack-manufacturers-for-bulk-orders-in-delhi",
     priority: 0.6,
-    changeFrequency: "weekly",
+    changeFrequency: "daily",
   },
   {
     path: "/blog/hydraulic-components-supplier-germany",
     priority: 0.6,
-    changeFrequency: "weekly",
+    changeFrequency: "daily",
+  },
+  {
+    path: "/blog/hydraulic-cylinder-solutions-germany",
+    priority: 0.6,
+    changeFrequency: "daily",
   },
 ];
 
